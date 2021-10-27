@@ -1,17 +1,22 @@
 ### 🔫 MAFIA31
+[디자인][design]
+
+<br></br>
 
 ### 🤙🏻 협업 규칙
 [그라운드 룰][ground-rule]  
-[컨벤션][convention]  
 [브랜치 전략][branch-strategy]  
+[컨벤션][convention]  
 
 <br></br>
-<details>
-  <summary><b>🙆🏻‍♂️ 데일리 스크럼</b></summary>
 
-  * [10/25]
-  * [10/26]
-  * [10/27] 
+### 🙆🏻‍♂️ 데일리 스크럼
+<details>
+  <summary><b>스크럼 기록</b></summary>
+
+  * [[10.25] 스크럼][10/25]
+  * [[10.26] 스크럼][10/26]
+  * [[10.27] 스크럼][10/27]
 
 </details>
 <br></br>
@@ -23,6 +28,7 @@
 [데브로그][devlog]
 <br></br>
 
+[design]: https://www.figma.com/file/t5XZb9VtAkkOFe5EK2taaH/MAFIA?node-id=0%3A1
 
 [ground-rule]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/%F0%9F%A4%99%F0%9F%8F%BB-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0
 [convention]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/%E2%9C%A8-%EC%BB%A8%EB%B2%A4%EC%85%98
