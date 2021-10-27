@@ -3,9 +3,9 @@
 #### 🤙🏻 규칙
 [그라운드 룰](https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/%F0%9F%A4%99%F0%9F%8F%BB-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 
-[컨벤션]()
+[컨벤션](https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
 
-[브랜치 전략]()
+[브랜치 전략](https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
 
 <br></br>
 <details>
