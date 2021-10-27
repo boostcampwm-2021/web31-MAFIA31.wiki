@@ -18,7 +18,7 @@
 #### 🤦🏻‍♂️ 스프린트 회고
 <br></br>
 #### 📘 데브로그
-* [데브로그][devlog]
+[데브로그][devlog]
 <br></br>
 
 [10/27]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/%5B10.27%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC
