@@ -25,7 +25,26 @@
 <br></br>
 
 ### 📘 개발일지
-[데브로그][devlog]
+<details>
+  <summary>함께쓰는 개발일지</summary>
+
+  * [[2021.10.26] Lerna][lerna]
+  * [[2021.10.27] tsx][tsx]
+</details>
+
+<!-- <details>
+  <summary> donggoolosori의 개발일지</summary>
+</details>
+<details>
+  <summary> dailyco의 개발일지</summary>
+</details>
+<details>
+  <summary> Kim-Hyumjo의 개발일지</summary>
+</details>
+<details>
+  <summary> binimini의 개발일지</summary>
+</details>
+-->
 <br></br>
 
 [design]: https://www.figma.com/file/t5XZb9VtAkkOFe5EK2taaH/MAFIA?node-id=0%3A1
@@ -38,4 +57,5 @@
 [10/26]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/%5B10.26%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC
 [10/27]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/%5B10.27%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC
 
-[devlog]: https://www.notion.so/6ade18485a49483d92081c7af6beaee0?v=fb649a9aca644891a5ce76bff09205f1
+[lerna]: https://www.notion.so/Lerna-085a77ac4c7f4eca8d33e83a1bb2f6bb
+[tsx]: https://www.notion.so/tsx-c2670cc079c24ccfbb7d0ba529c96574
