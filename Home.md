@@ -35,3 +35,7 @@
 - 협업 방식의 전반적인 규칙은 [그라운드 룰][ground-rule]을 따릅니다.
 - 코딩 컨벤션은 [컨벤션][convention]을 따릅니다.
 - 브랜칭은 [브랜치 전략][branch-strategy]을 따릅니다.
+
+[ground-rule]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/🤙🏻-그라운드-룰
+[convention]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/✨-컨벤션
+[branch-strategy]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/↲↳-브랜치-전략
