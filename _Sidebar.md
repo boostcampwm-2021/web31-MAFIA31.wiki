@@ -54,10 +54,10 @@
 [convention]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/✨-컨벤션
 [branch-strategy]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/↲↳-브랜치-전략
 
-[10/25]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/%5B10.25%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC
-[10/26]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/%5B10.26%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC
-[10/27]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/%5B10.27%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC
-[10/28]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/%5B10.28%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC
+[10/25]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/[10.25]-데일리-스크럼
+[10/26]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/[10.26]-데일리-스크럼
+[10/27]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/[10.27]-데일리-스크럼
+[10/28]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/[10.28]-데일리-스크럼
 
 [lerna]: https://www.notion.so/Lerna-085a77ac4c7f4eca8d33e83a1bb2f6bb
 [tsx]: https://www.notion.so/tsx-c2670cc079c24ccfbb7d0ba529c96574
