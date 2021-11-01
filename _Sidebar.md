@@ -24,11 +24,17 @@
 <br></br>
 
 ### 🤦🏻‍♂️ 스프린트 회고
+<details>
+  <summary><b>스프린트 회고</b></summary>
+
+  * [1주차 회고]
+</details>
+
 <br></br>
 
 ### 📘 개발일지
 <details>
-  <summary>함께쓰는 개발일지</summary>
+  <summary><b>함께 쓰는 개발일지</b></summary>
 
   * [[2021.10.26] Lerna][lerna]
   * [[2021.10.27] tsx][tsx]
@@ -60,6 +66,8 @@
 [10/27]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/[10.27]-데일리-스크럼
 [10/28]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/[10.28]-데일리-스크럼
 [10/29]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/%5B10-29%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC
+[1주차 회고]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/%5B10.-29%5D-Sprint-1-%ED%9A%8C%EA%B3%A0
+
 
 [lerna]: https://www.notion.so/Lerna-085a77ac4c7f4eca8d33e83a1bb2f6bb
 [tsx]: https://www.notion.so/tsx-c2670cc079c24ccfbb7d0ba529c96574
