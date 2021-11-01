@@ -25,7 +25,7 @@
 
 ### 스프린트 회의
 <details>
-  <summary><b>스크럼 기록</b></summary>
+  <summary><b>스프린트 회의</b></summary>
 
   * [[11.01] 스프린트 회의][11/01]
 
