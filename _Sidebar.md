@@ -39,6 +39,8 @@
   <summary><b>스프린트 회고</b></summary>
 
   * [1주차 회고]
+  * [2주차 회고]
+
 </details>
 
 <br></br>
@@ -83,6 +85,7 @@
 [11/02]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/%5B11.02%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC
 [11/03]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/%5B11.03%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC
 [11/04]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/%5B11.04%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC
+[2주차 회고]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/%5B10.-29%5D-Sprint-2-%ED%9A%8C%EA%B3%A0
 
 [11/08]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/%5B11.08%5D-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98
 
