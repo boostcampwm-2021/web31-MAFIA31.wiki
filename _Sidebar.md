@@ -91,7 +91,7 @@
 
 
 [11/08]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/%5B11.08%5D-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98
-[11/09]: 
+[11/09]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/%5B11.09%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC
 [11/10]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/%5B11.10%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC
 
 [lerna]: https://www.notion.so/Lerna-085a77ac4c7f4eca8d33e83a1bb2f6bb
