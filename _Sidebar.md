@@ -22,6 +22,8 @@
   * [[11.02] 스크럼][11/02]
   * [[11.03] 스크럼][11/03]
   * [[11.04] 스크럼][11/04]
+  * [[11.09] 스크럼][11/09]
+  * [[11.10] 스크럼][11/10]
 
 </details>
 
@@ -87,7 +89,10 @@
 [11/04]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/%5B11.04%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC
 [2주차 회고]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/%5B10.-29%5D-Sprint-2-%ED%9A%8C%EA%B3%A0
 
+
 [11/08]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/%5B11.08%5D-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98
+[11/09]: 
+[11/10]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/%5B11.10%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC
 
 [lerna]: https://www.notion.so/Lerna-085a77ac4c7f4eca8d33e83a1bb2f6bb
 [tsx]: https://www.notion.so/tsx-c2670cc079c24ccfbb7d0ba529c96574
