@@ -33,9 +33,9 @@
 <details>
   <summary><b>스프린트 회의</b></summary>
 
-  * [[11.01] 스프린트 회의][11/01]
-  * [[11.08] 스프린트 회의][11/08]
-  * [[11.15] 스프린트 회의][11/15]
+  * [1주차 스프린트 회의][11/01]
+  * [2주차 스프린트 회의][11/08]
+  * [3주차 스프린트 회의][11/15]
 
 </details>
 
@@ -45,6 +45,7 @@
 
   * [1주차 회고]
   * [2주차 회고]
+  * [3주차 회고]
 
 </details>
 
@@ -96,8 +97,11 @@
 [11/08]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/%5B11.08%5D-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98
 [11/09]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/%5B11.09%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC
 [11/10]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/%5B11.10%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC
+[3주차 회고]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/%5B10.27%5D-Sprint-3-%ED%9A%8C%EA%B3%A0
+
 [11/15]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/%5B11.15%5D-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98
 [11/16]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/%5B11.16%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC
 [11/17]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/%5B11.17%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC
+
 [lerna]: https://www.notion.so/Lerna-085a77ac4c7f4eca8d33e83a1bb2f6bb
 [tsx]: https://www.notion.so/tsx-c2670cc079c24ccfbb7d0ba529c96574
