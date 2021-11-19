@@ -5,15 +5,14 @@
 ## 👋 소개
 
 웹에서 설치 없이 간편하게 즐길 수 있는 마피아 게임
-<br/><br/><br/>
+<br/><br/>
 
-## 📘 개발일지
-<details>
-  <summary>함께쓰는 개발일지</summary>
+## 📘 [개발일지](https://seed-cry-ce7.notion.site/6ade18485a49483d92081c7af6beaee0?v=fb649a9aca644891a5ce76bff09205f1)
+개발 중 겪은 문제와 배운 점! 다양한 이야기를 기록합니다.
+<br/><br/>
 
-  * [[2021.10.26] Lerna](https://www.notion.so/Lerna-085a77ac4c7f4eca8d33e83a1bb2f6bb)
-  * [[2021.10.27] tsx](https://www.notion.so/tsx-c2670cc079c24ccfbb7d0ba529c96574)
-</details>
+## 🐧 [디자인](https://www.figma.com/file/t5XZb9VtAkkOFe5EK2taaH/MAFIA?node-id=0%3A1)
+피그마로 표현된 마피아 31의 UI
 
 <!-- <details>
   <summary> donggoolosori의 개발일지</summary>
@@ -29,7 +28,7 @@
 </details>
 -->
 
-<br/><br/><br/>
+<br/><br/>
 
 ## 🤙🏻 개발 규칙
 - 협업 방식의 전반적인 규칙은 [그라운드 룰][ground-rule]을 따릅니다.
