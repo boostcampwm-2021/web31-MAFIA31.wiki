@@ -1,6 +1,4 @@
-# 🔫 MAFIA31 ![version-0.0.0](https://img.shields.io/badge/version-v0.0.0-blue)
-
-<br/>
+# 🔫 MAFIA31 ![version-0.0.0](https://img.shields.io/badge/version-v0.0.1-blue)
 
 ## 👋 소개
 
