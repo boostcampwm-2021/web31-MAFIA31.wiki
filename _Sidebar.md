@@ -40,6 +40,7 @@
 * [3주차 스프린트 회의][11/08]
 * [4주차 스프린트 회의][11/15]
 * [5주차 스프린트 회의][11/22]
+* [6주차 스프린트 회의][11/29]
 
 <br></br>
 
@@ -110,6 +111,8 @@
 [11/23]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/%5B11.23%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC
 [11/24]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/%5B11.24%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC
 [11/25]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/%5B11.25%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC
+
+[11/29]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/6%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98
 
 [lerna]: https://www.notion.so/Lerna-085a77ac4c7f4eca8d33e83a1bb2f6bb
 [tsx]: https://www.notion.so/tsx-c2670cc079c24ccfbb7d0ba529c96574
