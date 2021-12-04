@@ -55,12 +55,17 @@
 
 <br></br>
 
-### 📘 개발일지
+### 📘 ETC
 <details>
   <summary><b>함께 쓰는 개발일지</b></summary>
 
   * [[2021.10.26] Lerna][lerna]
   * [[2021.10.27] tsx][tsx]
+</details>
+<details>
+  <summary><b>갤러리</b></summary>
+
+  * [[2021.12.03] 수료식][수료식]
 </details>
 
 <!-- <details>
@@ -122,3 +127,5 @@
 
 [lerna]: https://www.notion.so/Lerna-085a77ac4c7f4eca8d33e83a1bb2f6bb
 [tsx]: https://www.notion.so/tsx-c2670cc079c24ccfbb7d0ba529c96574
+
+[수료식]:
