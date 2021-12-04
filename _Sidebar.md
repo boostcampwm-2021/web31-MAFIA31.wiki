@@ -128,4 +128,4 @@
 [lerna]: https://www.notion.so/Lerna-085a77ac4c7f4eca8d33e83a1bb2f6bb
 [tsx]: https://www.notion.so/tsx-c2670cc079c24ccfbb7d0ba529c96574
 
-[수료식]:
+[수료식]: https://github.com/boostcampwm-2021/web31-MAFIA31/wiki/%EC%88%98%EB%A3%8C%EC%8B%9D-%EC%82%AC%EC%A7%84
